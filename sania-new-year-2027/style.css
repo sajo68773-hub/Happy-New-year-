@@ -1,0 +1,32 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Baloo 2',cursive;color:#3b2b45;background:linear-gradient(#bfe3ff,#ffd9ec) fixed;min-height:100vh;overflow-x:hidden}
+aside{position:fixed;top:0;bottom:0;left:0;width:220px;background:#fff;padding:24px 16px;border-right:6px dotted #ff9ec4;z-index:5}
+.name{font-size:1.6rem;font-weight:800;color:#e0457b;margin-bottom:24px}
+nav a{display:block;padding:8px 14px;margin:6px 0;border-radius:20px;color:inherit;text-decoration:none}
+nav a:hover,nav .on{background:#ffe08a}
+main{margin-left:220px;padding:32px 20px 100px;text-align:center;position:relative;z-index:2}
+h1{font-size:clamp(2.2rem,6vw,4.5rem);line-height:1.1;color:#7b3fb5;text-shadow:4px 4px #fff}
+p{font-size:1.2rem;margin:10px}
+.row{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin:24px}
+.toon{width:150px;animation:hop 1.6s ease-in-out infinite;cursor:pointer}
+.toon:nth-child(2n){animation-delay:.5s}
+.eyes{animation:blink 4s infinite;transform-origin:60px 70px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin:28px auto;max-width:850px}
+.card{background:#fff;border-radius:28px;padding:20px;border:4px solid #ffb6d2}
+.card span{font-size:3rem}
+.btn{display:inline-block;background:#e0457b;color:#fff;border:0;border-radius:30px;padding:10px 26px;font:800 1.1rem 'Baloo 2',cursive;text-decoration:none;cursor:pointer;margin:12px}
+input{font:inherit;padding:10px 18px;border-radius:30px;border:3px solid #ff9ec4;width:min(320px,90%)}
+li{list-style:none;background:#fff;border-radius:20px;padding:8px;margin:8px auto;max-width:420px;overflow-wrap:anywhere}
+#count{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:20px;font-size:1.8rem;font-weight:800}
+#count div{background:#fff;border-radius:22px;padding:10px 18px;min-width:90px}
+.float,.flower{position:fixed;pointer-events:none;animation:up linear forwards}
+.float{bottom:-90px;font-size:3.5rem;pointer-events:auto;cursor:pointer;z-index:3}
+.flower{top:-50px;font-size:1.6rem;animation-name:fall;z-index:1}
+.spark{position:fixed;width:9px;height:9px;border-radius:50%;pointer-events:none;z-index:9;transition:transform 1s ease-out,opacity 1s}
+figcaption{background:#fff;border-radius:20px;padding:4px 14px;font-weight:800;font-size:1.2rem;color:#e0457b}
+.friends figure:nth-child(2n) .toon{animation-delay:.5s}
+@keyframes up{to{transform:translateY(-120vh) rotate(15deg)}}
+@keyframes fall{to{transform:translateY(115vh) rotate(360deg)}}
+@keyframes hop{50%{transform:translateY(-16px) rotate(4deg)}}
+@keyframes blink{46%,54%{transform:none}50%{transform:scaleY(.1)}}
+@media(max-width:700px){aside{position:static;width:auto;border-right:0;text-align:center}nav a{display:inline-block}main{margin:0}}
